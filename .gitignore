@@ -1,0 +1,17 @@
+# Hasil build & cache Android/Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+
+# Database mentah berukuran >100MB (gunakan books.db.bin atau Git LFS)
+data/books.db
+data/books.db.gz
+
+# File sistem
+.DS_Store
+Thumbs.db
